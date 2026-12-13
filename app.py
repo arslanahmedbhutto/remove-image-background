@@ -4,8 +4,6 @@ from PIL import Image
 import io
 
 
-import utils.transport
-import utils.session
 st.title("Remove Background")
 st.write("Upload an image and remove its background instantly.")
 
